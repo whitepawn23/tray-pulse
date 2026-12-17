@@ -118,7 +118,7 @@ public partial class MainWindow : Window
         if (message is null && !trayAvailable)
             message = "Windows is still registering some tray icons. TrayPulse will retry.";
         if (message is null && tray.PlacementFailed)
-            message = "Some indicators may be in the hidden icons menu.";
+            message = "Some indicators may be hidden. In Windows taskbar settings, check Other system tray icons.";
         Warning.Text = message;
         Warning.Visibility = message is null ? Visibility.Collapsed : Visibility.Visible;
     }

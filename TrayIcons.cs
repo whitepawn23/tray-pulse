@@ -149,9 +149,10 @@ internal sealed class TrayIcons : IDisposable
         return null;
     }
 
+    // The GUID already incorporates the executable path. Explorer may store the path
+    // using a known-folder identifier instead of an absolute path.
     private static bool IsOwnEntry(RegistryKey entry, Guid guid) =>
-        Guid.TryParse(entry.GetValue("IconGuid") as string, out var identity) && identity == guid &&
-        string.Equals(entry.GetValue("ExecutablePath") as string, Environment.ProcessPath, StringComparison.OrdinalIgnoreCase);
+        Guid.TryParse(entry.GetValue("IconGuid") as string, out var identity) && identity == guid;
 
     private bool Update(int id, MetricCard card, TrayGlyph glyph, string tip, int size, bool lightTheme)
     {

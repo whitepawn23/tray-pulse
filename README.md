@@ -10,7 +10,10 @@ TrayPulse puts live CPU, memory, disk activity, network traffic, GPU, and system
 
 1. Download the `win-x64` ZIP from the [latest release](https://github.com/whitepawn23/tray-pulse/releases/latest).
 2. Extract it to a folder you want to keep and run `TrayPulse.exe`.
-3. Turn on **Show in tray** for each metric you want next to the clock.
+3. Turn on **Show in tray** in TrayPulse for each metric you want to display.
+4. Right-click the taskbar, open **Taskbar settings → Other system tray icons**, and turn on each TrayPulse indicator you want next to the clock. You can also drag it from the hidden icons menu next to the clock.
+
+If you move `TrayPulse.exe` to a different folder, Windows may create new tray entries. Check the hidden icons menu while the new copy is running so you can place its active indicators.
 
 ## Use
 
